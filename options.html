@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Vivaldi Mod Manager - Options</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 16px; }
+    .mod { border: 1px solid #ddd; padding: 10px; margin-bottom: 10px; }
+    .header { display: flex; justify-content: space-between; align-items: center; }
+    .muted { color: #666; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h2>Vivaldi Mod Manager - Options</h2>
+  <div>
+    <button id="addFromUrl">Add from URL</button>
+    <input type="text" id="urlInput" placeholder="https://example.com/my-mod.json" style="width: 60%">
+  </div>
+  <div style="margin-top:10px">
+    <input type="file" id="fileInput" accept="application/json">
+    <button id="importBtn">Import</button>
+    <button id="exportBtn">Export All</button>
+  </div>
+  <h3 style="margin-top:20px">Installed Mods</h3>
+  <div id="mods"></div>
+  <hr/>
+  <h3>Vivaldi UI Mods (Native)</h3>
+  <p class="muted">These actions modify files in your local Vivaldi installation via a native helper. You will be asked to approve before any change.</p>
+  <div>
+    <button id="nativePing">Check Helper</button>
+    <button id="nativeDryRun">Dry Run Apply</button>
+    <button id="nativeApply">Apply to Vivaldi</button>
+    <input id="rollbackId" placeholder="backup id" />
+    <button id="nativeRollback">Rollback</button>
+  </div>
+  <div id="nativeStatus" class="muted" style="margin-top:8px"></div>
+  <script src="options.js" type="module"></script>
+</body>
+</html>

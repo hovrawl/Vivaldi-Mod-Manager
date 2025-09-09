@@ -1,0 +1,9 @@
+{
+  "name": "com.vivaldi.modmanager",
+  "description": "Vivaldi Mod Manager Native Host",
+  "path": "C:\\Program Files\\VivaldiModManagerNativeHost\\vivaldi-modmanager-native.exe",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://__EXTENSION_ID__/"
+  ]
+}

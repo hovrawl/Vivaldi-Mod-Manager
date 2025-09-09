@@ -1,0 +1,16 @@
+{
+  "name": "VivaldiModManager",
+  "version": "1.0.0",
+  "description": "Vivaldi Mod Manager extension dev setup",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc && node ./scripts/copy-static.cjs",
+    "clean": "powershell -NoProfile -Command \"if (Test-Path dist) { Remove-Item -Recurse -Force dist }\""
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.5.3",
+    "@types/chrome": "^0.0.266"
+  },
+  "private": true
+}

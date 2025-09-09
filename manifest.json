@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Vivaldi Mod Manager",
+  "description": "Manage user mods (scripts and styles) for websites in Vivaldi/Chromium.",
+  "version": "0.1.0",
+  "action": {
+    "default_title": "Vivaldi Mod Manager",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab",
+    "downloads",
+    "alarms",
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}
